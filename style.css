@@ -1,0 +1,21 @@
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: #edefdd;
+    color: #333;
+    text-align: center;
+}
+
+/* Naslov */
+h1 {
+    font-weight: 600;
+    color: #1e3a8a;
+    background-color: #dbeafe;
+
+}
+
+/* Odlomci */
+p {
+    font-style: italic;
+    color: #5f79bf;
+
+}
